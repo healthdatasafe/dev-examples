@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+### Changed
+- Lint toolchain: eslint 10 and neostandard 0.14.1 (dev only, no code change).
+
 ## 1.0.0 — 2026-11-17
 
 ### Added

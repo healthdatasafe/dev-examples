@@ -13,8 +13,8 @@
     "lint:fix": "eslint . --fix"
   },
   "devDependencies": {
-    "eslint": "^9.39.4",
+    "eslint": "^10.16.0",
     "globals": "^16.0.0",
-    "neostandard": "^0.12.2"
+    "neostandard": "^0.14.1"
   }
 }
