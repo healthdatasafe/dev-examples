@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Changed
+- `weight-quickstart`: ws 8.21.3 -> 8.23.3 in the lockfile (Dependabot high, GHSA-37g9-w4hg-h9qr, via engine.io-client 6.6.9).
 - Lint toolchain: eslint 10 and neostandard 0.14.1 (dev only, no code change).
 
 ## 1.0.0 — 2026-11-17
